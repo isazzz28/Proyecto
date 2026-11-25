@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prueba 1</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="header.css">
+</head>
+<body>
+    <header class="header">
+        <div class="Logo">
+            <img height="50" src="logo_tecmovil.svg" alt="Tecmovil">
+            <div class="bv2-wrap">
+                <div class="bv2-row">
+                    <span class="bv2-l">T</span>
+                    <span class="bv2-l">E</span>
+                    <span class="bv2-l">C</span>
+                    <span class="bv2-l"> </span>
+                    <span class="bv2-l blue">M</span>
+                    <span class="bv2-l blue">O</span>
+                    <span class="bv2-l blue">V</span>
+                    <span class="bv2-l blue">I</span>
+                    <span class="bv2-l blue">L</span>
+                </div>
+            </div>
+        </div>
+        <input type="checkbox" id="menu_click">
+        <label for="menu_click" class="menu_button" aria-label="Abrir menú">
+            <img width="30" src="menu.svg" alt="">
+        </label>
+        <ul class="nav">
+            <li><a href="inicio.html">Inicio</a></li>
+            <li><a href="tarifas.html">Tarifas</a></li>
+            <li><a href="testimonios.html">Testimonios</a></li>
+            <li><a href="contacto.html" aria-current="page">Contacto</a></li>
+            <li>
+                <button class="persona" type="button" aria-label="Perfil">
+                    <img height="25" src="usuario.png" alt="">
+                </button>
+            </li>
+        </ul>
+    </header>
+    <main class="contacto-layout">
+        <aside class="anuncio izquierdo">
+            <img src="banner1.png" alt="Banner 1 de Roblox Studio">
+        </aside>
+        <div class="contenido-central">
+            <section id="cuadroDePresen">
+                <div>
+                    <h2 id="presentacion">
+                    Sobre Nosotros
+                    </h2>
+                </div>
+                <div>
+                    <p id="cuerpo">
+                        Somos un servicio técnico de calidad que te brinda garantía en cada momento. Solucionamos problemas relacionados al hardware y software de tu celular, laptop o computadora. Llevamos más de 10 años ayudando a los demás con sus dispositivos. Permítenos apoyarte.
+                    </p>
+                </div>
+            </section>
+            <section id="cuadro">
+                <form action="#" method="get">
+                    <div>
+                        <input type="text" name="" placeholder="Nombre" class="write" id="name" required>
+                    </div>
+                    <div>
+                        <input type="text" name="" id="number" placeholder="9XX-XXX-XXX" class="write" required>
+                    </div>
+                    <div>
+                        <input type="email" name="" id="email" placeholder="example@email.com" class="write" required>
+                    </div>
+                    <div>
+                        <textarea name="" id="something" placeholder="Escribe tu mensaje aquí..." class="write" required></textarea>
+                    </div>
+                    <button>Enviar</button>
+                </form>
+                <div id="mensaje-exito" class="success-message">
+                    Formulario enviado!
+                </div>
+            </section>
+        </div>
+        <aside class="anuncio derecho">
+            <video autoplay muted loop playsinline aria-label="Banner 2 en video">
+                <source src="banner2.mp4" type="video/mp4">
+                Tu navegador no soporta la reproducción de videos.
+            </video>
+        </aside>
+    </main>
+    <script src="app.js"></script>
+</body>
+</html>

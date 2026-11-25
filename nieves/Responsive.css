@@ -1,0 +1,129 @@
+.menu_button {
+        display: none;
+        margin-right: 20px;
+    }
+
+.header .nav a[aria-current="page"] {
+    color: #11A7B3;
+    text-decoration: none;
+}
+
+ @media (max-width: 1100px) {
+    .header {
+        gap: 12px;
+        padding: 10px;
+        font-size: 16px;
+    }
+
+    .Logo {
+        height: 40px;
+    }
+
+    .nav {
+        gap: 8px;
+    }
+
+    .Buscar {
+        width: 130px;
+    }
+
+    .carrito {
+        width: 70px;
+    }
+}
+@media (max-width:768px) {
+        .main {
+            grid-template-areas:
+                "menu"
+                "content";
+            grid-template-columns: minmax(0, 1fr);
+            height: auto;
+            min-height: calc(100vh - 104px);
+        }
+
+        .Testimonio_nav,
+        .Testimonios {
+            width: 100%;
+            min-width: 0;
+            box-sizing: border-box;
+        }
+
+        .Testimonios {
+            margin: 24px auto 0;
+        }
+
+        .publicacion {
+            box-sizing: border-box;
+        }
+
+        .Testimonio_click {
+            font-size: 14px;
+        }
+
+        .Testimonio_click h2 {
+            font-size: 20px;
+        }
+
+        .publicacion__usuario h2 {
+            font-size: 20px;
+        }
+
+        .publicacion__usuario time,
+        .publicacion__comentario {
+            font-size: 13px;
+        }
+
+        .publicacion__contenido {
+            font-size: 22px;
+        }
+
+        .publicacion__pie {
+            font-size: 16px;
+        }
+
+        .avatar__text {
+            font-size: 18px;
+        }
+
+        .header {
+            position: relative;
+        }
+
+        .menu_button {
+            display: block;
+            margin-right: 20px;
+        }
+
+        .nav {
+             
+            display: none;
+            position: absolute;
+            top: 100%;
+            width: 100vw;
+            left: 0;
+            flex-direction: column;
+             padding: 0;
+             color: white;
+             gap: 5px;
+             padding: 10px;
+        }
+
+        .nav>li {
+            display: block;
+            width: 100%;
+            background-color: black;
+            text-align: center;
+           
+        }
+        .Testimonio_nav > div > video {
+            display: none;
+        }
+    }
+#menu_click {
+        display: none;
+        }
+
+        #menu_click:checked~.nav {
+        display: flex;
+        background-color: black;
+        }

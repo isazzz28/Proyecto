@@ -1,0 +1,71 @@
+.menu_button {
+        display: none;
+        margin-right: 20px;
+    }
+
+ @media (max-width: 1100px) {
+    .header {
+        gap: 12px;
+        padding: 10px;
+        font-size: 16px;
+    }
+
+    .Logo {
+        height: 40px;
+    }
+
+    .nav {
+        gap: 8px;
+    }
+
+    .Buscar {
+        width: 130px;
+    }
+
+    .carrito {
+        width: 70px;
+    }
+}
+
+    @media (max-width:768px) {
+        .header {
+            position: relative;
+        }
+
+        .menu_button {
+            display: block;
+            margin-right: 20px;
+        }
+
+        .nav {
+
+            display: none;
+            position: absolute;
+            top: 100%;
+            width: 100vw;
+            left: 0;
+            flex-direction: column;
+             padding: 0;
+             color: white;
+             gap: 5px;
+             padding: 10px;
+        }
+
+        .nav>li {
+            display: block;
+            width: 100%;
+            background-color: black;
+            text-align: center;
+
+        }
+
+    }
+
+#menu_click {
+        display: none;
+        }
+
+        #menu_click:checked~.nav {
+        display: flex;
+        background-color: black;
+        }

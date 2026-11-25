@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 192" width="120" height="192">
+  
+  <path fill="#11A8B4" fill-rule="evenodd" d="
+    M 25 10 H 95 A 15 15 0 0 1 110 25 V 167 A 15 15 0 0 1 95 182 H 25 A 15 15 0 0 1 10 167 V 25 A 15 15 0 0 1 25 10 Z
+    M 25 22 H 95 A 3 3 0 0 1 98 25 V 147 A 3 3 0 0 1 95 150 H 25 A 3 3 0 0 1 22 147 V 25 A 3 3 0 0 1 25 22 Z
+    M 60 159.5 A 6.5 6.5 0 1 0 60 172.5 A 6.5 6.5 0 1 0 60 159.5 Z
+  " />
+
+  
+  <g>
+    <path d="M 62.1 62.1 A 24 24 0 0 0 40.3 99.8" fill="none" stroke="#11A8B4" stroke-width="6.5" stroke-linecap="round" />
+    <polygon points="32.0,101.9 45.2,92.7 44.3,105.5" fill="#11A8B4" />
+  </g>
+  <g transform="rotate(180 60 86)">
+    <path d="M 62.1 62.1 A 24 24 0 0 0 40.3 99.8" fill="none" stroke="#11A8B4" stroke-width="6.5" stroke-linecap="round" />
+    <polygon points="32.0,101.9 45.2,92.7 44.3,105.5" fill="#11A8B4" />
+  </g>
+</svg>

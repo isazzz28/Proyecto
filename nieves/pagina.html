@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="logo.css">
+    <link rel="stylesheet" href="Responsive.css">
+</head>
+<body>
+  <header class="header">
+    <div class="Logo">
+        <img  height="50px" src="logo_tecmovil.svg">
+            <div class="bv2-wrap">
+                <div class="bv2-row">
+                    <span class="bv2-l">T</span>
+                    <span class="bv2-l">E</span>
+                    <span class="bv2-l">C</span>
+                    <span class="bv2-l"> </span>
+                    <span class="bv2-l blue">M</span>
+                    <span class="bv2-l blue">O</span>
+                    <span class="bv2-l blue">V</span>
+                    <span class="bv2-l blue">I</span>
+                    <span class="bv2-l blue">L</span>
+                </div>
+            </div>
+        </div>
+        <input type="checkbox" id="menu_click">
+    <label for="menu_click" class="menu_button">
+            <img width="30" src="menu.svg" alt="">
+    </label>
+    <ul class="nav">
+        <li><a href="inicio.html">Inicio</a></li>
+        <li><a href="tarifas.html">Tarifas</a></li>
+        <li><a href="testimonios.html" aria-current="page">Testimonios</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li></li>
+        <li>
+            <button class="persona">
+                <img height="25px" src="usuario.png">
+            </button>
+        </li>
+    </ul>
+
+  </header>
+   <main class="main">
+        <section class="Testimonio_nav">
+            <div class="Testimonio_click">
+                <h2>Ingresa tu Testimonio</h2>
+                <p>Comparte tu opinión con otros clientes</p>
+                <button id="abrir" onclick="abrirFormulario()">Escribir mi opinión</button>
+
+            </div>
+            <div style="display: flex;">
+                <video style="margin:auto" width="96%" height="auto"  autoplay loop muted>
+                    <source src="VIDEO.mp4" type="video/mp4">
+                    Tu navegador no soporta la reproducción de videos.
+                </video>
+            </div>
+
+        </section>
+        <section class="Testimonios">
+        </section>
+        <template id="plantilla_Template"  hidden>
+            <article class="publicacion">
+                <header class="publicacion__cabecera flexRow">
+                    <div class="publicacion__usuario flexRow">
+                        <div src="" alt="" class="publicacion__avatar">
+                            <p class="avatar__text"></p>
+                        </div>
+                        <h2 class="ComentarioUsuario">PO-Nagi28</h2>
+                        <time class="ComentarioFecha" datetime="28/09/26">28/09/26</time>
+                    </div>
+                </header>
+                <div class="publicacion__contenido" ></div>
+                <div class="publicacion__media" id="publicacion__media"></div>
+                <footer class="publicacion__pie flexRow">
+                    <button class="publicacion__estado"> útil </button>
+                    <p class="publicacion__comentario"> Hay <span class="publicacion__cantidad">0</span> personas que encontraron esto de útilidad </p>
+                </footer>
+            </article>
+        </template>
+        <dialog id="dialog">
+            <form class="formulario">
+                <div class="form-group">
+
+                <div> 
+                
+                    <label class="form-label"  for="comentario">Escribe una opinión: </label>
+
+                </div>
+                <textarea name="opinión" 
+                id="comentario" 
+                cols="30" 
+                rows="6"
+                placeholder="¿Que deben saber otros del servicio de tecmovil?"></textarea>
+                </div>
+                <div class="form-group"> 
+                <div>
+                
+                <label class="form-label">Compartir video o foto: </label>
+
+                </div>
+                <label class="form-upload" for="media">
+                    <span class="archivo_texto" id="archivo_texto">Selecciona una imagen o video</span>
+                <div class="archivo_icono" id="archivo_iconos">
+                    <img src="grabadora-de-leva.png" alt="Subir foto" height="60px">
+                    <img src="video-camera_4621909.png" alt="Subir video" height="68px">
+
+                </div>
+                <div class="archivo_lista" id="archivo_lista"></div>
+                    <span class="archivo_cantidad" id="archivo_cantidad"></span>
+
+                </label>
+                <input type="file" name="media" id="media" accept="image/*, video/* multiple">
+                </div>
+                
+                <div class="form-group">
+                <input type="button" id="enviar" onclick="EnviarDatos()" value="Enviar">
+                </div>
+
+            </form>
+            <button id="cerrar" onclick="cerrarFormulario()">Cerrar</button>
+        </dialog>
+    </main>
+<script src="eje.js"></script>
+
+</body>
+</html>
