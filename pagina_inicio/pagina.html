@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="logo.css">
+</head>
+<body>
+   
+  <header class="header">
+    <div class="Logo">
+        <img  height="50px" src="logo_tecmovil.svg">
+            <div class="bv2-wrap">
+                <div class="bv2-row">
+                    <span class="bv2-l">T</span>
+                    <span class="bv2-l">E</span>
+                    <span class="bv2-l">C</span>
+                    <span class="bv2-l"> </span>
+                    <span class="bv2-l blue">M</span>
+                    <span class="bv2-l blue">O</span>
+                    <span class="bv2-l blue">V</span>
+                    <span class="bv2-l blue">I</span>
+                    <span class="bv2-l blue">L</span>
+                </div>
+            </div>
+        </div>
+    <ul class="nav">
+        <li><a href="inicio.html">Inicio</a></li>
+        <li><a href="tarifas.html">Tarifas</a></li>
+        <li><a href="testimonios.html">Testimonios</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><input class="buscar" type="text"></li>
+        <li>
+            <button class="persona">
+                <img height="25px" src="usuario.png">
+            </button>
+        </li>
+    </ul>
+  </header>
+   <main class="main">
+        <section class="Testimonio_nav">
+            <div class="Testimonio_click">
+                <h2>Ingresa tu Testimonio</h2>
+                <p>Comparte tu opinión con otros clientes</p>
+                <button id="abrir" onclick="abrirFormulario()">Escribir mi opinión</button>
+            </div>
+        </section>
+        <section class="Testimonios">
+
+        </section>
+        <dialog id="dialog">
+            <form class="formulario">
+                <div class="form-group">
+
+                <div> 
+                
+                    <label class="form-label"  for="comentario">Escribe una opinión: </label>
+
+                </div>
+                <textarea name="opinión" 
+                id="comentario" 
+                cols="30" 
+                rows="6"
+                placeholder="¿Que deben saber otros del servicio de tecmovil?"></textarea>
+                </div>
+                <div class="form-group"> 
+                <div>
+                
+                <label class="form-label">Compartir video o foto: </label>
+
+                </div>
+                <label class="form-upload" for="media">
+                    <span class="archivo-texto">Selecciona una imagen o video</span>
+                <div class="archivo-icono">
+                    <img src="grabadora-de-leva.png" alt="Subir foto" height="60px">
+                    <img src="video-camera_4621909.png" alt="Subir video" height="68px">
+
+                </div>
+                </label>
+                <input type="file" name="media" id="media" accept="image/*, video/* multiple">
+                </div>
+                
+                <div class="form-group">
+                <input type="button" id="enviar" value="Enviar">
+                </div>
+
+            </form>
+            <button id="cerrar" onclick="cerrarFormulario()">Cerrar</button>
+        </dialog>
+    </main>
+<script src="eje.js"></script>
+
+</body>
+</html>
