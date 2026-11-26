@@ -7,6 +7,10 @@ html, body {
     padding: 0;
 }
 
+html {
+    overflow-x: clip;
+}
+
 body {
     background-color: #212665;
     display: flex;

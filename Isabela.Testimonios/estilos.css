@@ -3,6 +3,10 @@ body, a {
     all: unset;
 }
 
+html {
+    overflow-x: clip;
+}
+
 body {
     background-color: #212665;
 }
@@ -10,6 +14,8 @@ body {
 
 .header{
     box-sizing: border-box;
+    width: 100vw;
+    flex: 0 0 100vw;
     height: 72px;
     margin: 40px 0 0 0;
     display: flex;
@@ -36,6 +42,7 @@ body {
     justify-content: space-around;
     width: 100%;
     margin: 0;
+    padding: 0;
     align-items: center;
     list-style: none;
 }

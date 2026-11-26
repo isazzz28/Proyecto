@@ -4,6 +4,9 @@
 body, a {
     all: unset;
 }
+html {
+    overflow-x: clip;
+}
 body {
     background-color: #212665;
     font-family: Arial, sans-serif;

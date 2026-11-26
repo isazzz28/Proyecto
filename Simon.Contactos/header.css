@@ -6,7 +6,8 @@
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
-    width: 100%;
+    width: 100vw;
+    flex: 0 0 auto;
     margin: 40px 0 0;
     background-color: black;
     color: azure;

@@ -1,5 +1,7 @@
 .header {
     box-sizing: border-box;
+    width: 100vw;
+    flex: 0 0 100vw;
     height: 72px;
     position: relative;
     display: flex;
