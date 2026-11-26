@@ -13,7 +13,7 @@ body {
 }
 
 img {
-  max-width: 100%;  
+  max-width: 100%;
   height: auto;
   display: block;
 }
@@ -22,7 +22,7 @@ a {
   text-decoration: none;
 }
 
-.encabezado {+
+.encabezado {
   width: 70%;
   margin: 0 auto;
   padding: 10px 0 4px;
@@ -31,7 +31,7 @@ a {
 
 .logo {
   font-family: "Courier New", monospace;
-  font-size: clamp(1.8rem, 5vw, 2.6rem);  
+  font-size: clamp(1.8rem, 5vw, 2.6rem);
   color: #333;
   letter-spacing: 2px;
 }
@@ -121,15 +121,6 @@ a {
   margin-top: 2px;
 }
 
-@media (max-width: 600px) {
-  .encabezado {
-    width: 90%;
-  
-  
-  .columnas {
-    flex-direction: column;   
-    gap: 30px;
-
 .columna img,
 .logos img,
 .logos-pago img {
@@ -137,8 +128,19 @@ a {
   cursor: pointer;
   transition: transform 0.25s ease, filter 0.25s ease, box-shadow 0.25s ease;
 }
- 
+
 .efecto-hover {
   transform: scale(1.25);
   z-index: 10;
-  }}}}
+}
+
+@media (max-width: 600px) {
+  .encabezado {
+    width: 90%;
+  }
+
+  .columnas {
+    flex-direction: column;
+    gap: 30px;
+  }
+}
