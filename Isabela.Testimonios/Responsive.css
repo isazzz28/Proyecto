@@ -32,6 +32,13 @@
     }
 }
 @media (max-width:768px) {
+    #dialog{
+    width: 100%;
+    background-color: #212665;
+    border: none;
+    border-radius: 10px;
+
+}
         .main {
             grid-template-areas:
                 "menu"

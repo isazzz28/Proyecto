@@ -68,7 +68,9 @@
 
         // Guarda los datos de la opinion en un objeto para enviarlos a la plantilla.
         const JsonData = {
-            usuario: "UsuarioX",
+            // Obtiene el correo del usuario desde el almacenamiento local si está disponible, de lo contrario usa un nombre por defecto.
+            usuario: localStorage.getItem("correo") || "Usuario Anónimo", 
+            
             fecha: new Date().toLocaleDateString(),
             descripcion: descripcion,
             media: archivosSubidos,

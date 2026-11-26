@@ -50,17 +50,25 @@ body {
     cursor: pointer;
 }
 
+
+
 .nav > li:hover{
     color: cornflowerblue;
+    cursor: pointer;
 }
 
 
 .persona{
+    display: flex;
+    align-items: center;
+    justify-content: center;
     background-color: orange;
     border: none;
     width: 100px;
+    height: 29px;
     border-radius: 999px; 
-
+    cursor: pointer;
+    text-decoration: none;
 }
 
 .main {

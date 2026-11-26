@@ -93,6 +93,9 @@
 }
 
 .header .persona {
+    display: flex;
+    align-items: center;
+    justify-content: center;
     width: 100px;
     height: auto;
     margin: 0;
@@ -103,6 +106,7 @@
     background-color: orange;
     font: inherit;
     cursor: pointer;
+    text-decoration: none;
 }
 
 .menu_button {
