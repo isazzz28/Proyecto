@@ -133,7 +133,7 @@
     }
 
 const Comentarios = [{
-        usuario: "Pot-Nagi",
+        usuario: "Nagi67",
             fecha: "28/09/26",
             descripcion: "Excelente servicio, muy recomendable.",
             media: [],
@@ -145,7 +145,7 @@ const Comentarios = [{
             media: [],
         },
         {
-            usuario: "HermanosPollo",
+            usuario: "PollosHermanos",
             fecha: "30/09/26",
             descripcion: "La calidad del producto es impresionante, superó mis expectativas.",
             media: [],
