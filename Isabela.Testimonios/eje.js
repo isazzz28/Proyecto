@@ -12,7 +12,6 @@
         dialog.close();
     }
    
-
     // Elementos usados para mostrar los archivos seleccionados.
     let media = document.getElementById("media");
     let archivoTexto = document.getElementById("archivo_texto");
@@ -65,11 +64,10 @@
     function EnviarDatos() {
         let descripcion = document.getElementById("comentario").value;
         let archivosSubidos = document.getElementById("media").files;
-        const usuario = localStorage.getItem("correo").split("@")[0]; // Obtiene el nombre de usuario desde el correo almacenado en localStorage.
 
+        // Guarda los datos de la opinion en un objeto para enviarlos a la plantilla.
         const JsonData = {
-            // Obtiene el nombre de usuario desde el correo almacenado en localStorage si está disponible, de lo contrario usa un nombre por defecto.
-            usuario: usuario || "Usuario Anónimo",
+            usuario: "UsuarioX",
             fecha: new Date().toLocaleDateString(),
             descripcion: descripcion,
             media: archivosSubidos,
@@ -133,7 +131,7 @@
         document.querySelector(".Testimonios").prepend(publicacion);
     }
 
-const Comentarios = [{
+const Comentarios = [{ 
         usuario: "Nagi67",
             fecha: "28/09/26",
             descripcion: "Excelente servicio, muy recomendable.",
@@ -143,7 +141,7 @@ const Comentarios = [{
             usuario: "ShidouTeAmo",
             fecha: "29/09/26",
             descripcion: "Tuve un problema con mi pedido, pero el soporte fue muy amable y lo resolvieron rápido.",
-            media: [],
+            media: []
         },
         {
             usuario: "PollosHermanos",
@@ -152,7 +150,8 @@ const Comentarios = [{
             media: [],
         },
     ];
-// Agrega cada comentario a la plantilla despues de cargar el documento.
+
+    // Agrega cada comentario a la plantilla despues de cargar el documento.
     document.addEventListener("DOMContentLoaded", function () {
     for (let comentario of Comentarios) {
         crearPublicacion(comentario);
