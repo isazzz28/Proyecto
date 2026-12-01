@@ -1,10 +1,27 @@
 document.getElementById("btnLogin").addEventListener("click", function () {
-  const correo = document.getElementById("correo").value.trim();
-  const clave = document.getElementById("clave").value.trim();
+  const correoInput = document.getElementById("correo");
+  const claveInput = document.getElementById("clave");
+  const correo = correoInput.value.trim();
+  const clave = claveInput.value.trim();
   const mensaje = document.getElementById("errorLogin");
 
-  if (correo === "" || clave === "") {
-    mensaje.textContent = "Completa tu correo y contraseña.";
+  if (correo === "") {
+    mensaje.textContent = "Ingresa tu correo electrónico.";
+    correoInput.focus();
+    mensaje.style.color = "red";
+    return;
+  }
+
+  if (!correoInput.validity.valid) {
+    mensaje.textContent = "Ingresa un correo electrónico válido.";
+    correoInput.focus();
+    mensaje.style.color = "red";
+    return;
+  }
+
+  if (clave === "") {
+    mensaje.textContent = "Ingresa tu contraseña.";
+    claveInput.focus();
     mensaje.style.color = "red";
     return;
   }
