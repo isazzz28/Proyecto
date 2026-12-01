@@ -64,10 +64,11 @@
     function EnviarDatos() {
         let descripcion = document.getElementById("comentario").value;
         let archivosSubidos = document.getElementById("media").files;
+        const usuario = localStorage.getItem("correo").split("@")[0];  // Obtiene el nombre de usuario desde el correo almacenado en localStorage.
 
         // Guarda los datos de la opinion en un objeto para enviarlos a la plantilla.
         const JsonData = {
-            usuario: "UsuarioX",
+             usuario: usuario || "Usuario Anónimo",
             fecha: new Date().toLocaleDateString(),
             descripcion: descripcion,
             media: archivosSubidos,
