@@ -1,3 +1,4 @@
+/* Coloca los elementos en una fila y los centra en ambos ejes. */
 .bv2-row {
         display: flex;
         flex-direction: row;
@@ -5,12 +6,11 @@
         align-items: center;
 }
 
+/* Aplica un color turquesa al texto. */
 .blue {
         color: #11A7B3;
 }
-
-
-
+/* Repite el centrado de la fila y añade una separación de 1 px entre elementos. */
 .bv2-row{
     display:flex;
     align-items:center;
@@ -18,7 +18,7 @@
     gap:1px;
 }
 
-
+/* Añade un brillo dorado y anima cada letra con un movimiento vertical. */
 .bv2-l{
     text-shadow:
         0 0 6px rgba(200,176,0,.5),
@@ -28,6 +28,7 @@
         bv2-ola 2.5s ease-in-out infinite
 }
 
+/* Define el movimiento vertical: la letra sube a mitad de ciclo y vuelve a su lugar. */
 @keyframes bv2-ola{
     0%,100%{
         transform:translateY(0);
@@ -37,6 +38,7 @@
     }
 }
 
+/* Retrasa progresivamente la animación de cada letra para crear un efecto de onda. */
 .bv2-l:nth-child(2){animation-delay:.12s,.2s;}
 .bv2-l:nth-child(3){animation-delay:.24s,.4s;}
 .bv2-l:nth-child(4){animation-delay:.36s,.6s;}
@@ -48,6 +50,7 @@
 .bv2-l:nth-child(10){animation-delay:1.08s,1.8s;}
 
 
+/* Aplica al elemento tres animaciones: onda, brillo y giro. */
 .bv2-at{
     animation:
         bv2-ola 2.2s ease-in-out infinite,

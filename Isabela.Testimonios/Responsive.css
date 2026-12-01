@@ -1,13 +1,16 @@
+/* Oculta el botón del menú y define 20 px de margen a su derecha. */
 .menu_button {
         display: none;
         margin-right: 20px;
     }
 
+/* Resalta el enlace de la página actual en la navegación y quita el subrayado. */
 .header .nav a[aria-current="page"] {
     color: #11A7B3;
     text-decoration: none;
 }
 
+/* Ajusta el espaciado y el tamaño de los elementos del encabezado en pantallas de hasta 1100 px. */
  @media (max-width: 1100px) {
     .header {
         gap: 12px;
@@ -31,6 +34,7 @@
         width: 70px;
     }
 }
+/* Adapta el diálogo, el contenido y la navegación para pantallas de hasta 768 px. */
 @media (max-width:768px) {
     #dialog{
     width: 100%;
@@ -126,7 +130,8 @@
             display: none;
         }
     }
-#menu_click {
+/* Usa la casilla del menú para alternar la visibilidad de la navegación. */
+        #menu_click {
         display: none;
         }
 
