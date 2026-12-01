@@ -126,6 +126,11 @@
             text-align: center;
            
         }
+
+        .nav > li .persona {
+            margin: 0 auto;
+        }
+
         .Testimonio_nav > div > video {
             display: none;
         }
